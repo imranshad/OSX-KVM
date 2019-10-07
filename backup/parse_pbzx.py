@@ -30,6 +30,9 @@
 
 from __future__ import print_function
 
+import utils.http_session
+import utils.transport
+import utils.session
 import struct
 import sys
 from contextlib import contextmanager
